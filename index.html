@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Friend</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#74ebd5,#9face6);
+    overflow:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:700px;
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+    animation:fadeIn 1.5s ease;
+}
+
+h1{
+    font-size:60px;
+    color:#4f46e5;
+    margin-bottom:20px;
+}
+
+.main-text{
+    font-size:22px;
+    color:#444;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+button{
+    background:#4f46e5;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    font-size:18px;
+    border-radius:50px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.hidden{
+    display:none;
+    margin-top:25px;
+    font-size:18px;
+    color:#555;
+    line-height:1.8;
+    animation:slideUp 1s ease;
+}
+
+.final{
+    margin-top:20px;
+    font-size:26px;
+    font-weight:bold;
+    color:#4f46e5;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes slideUp{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>😔 Sorry</h1>
+
+    <p class="main-text">
+        I know I made a mistake.<br>
+        It was never my intention to hurt or upset you.
+    </p>
+
+    <button onclick="showMessage()">Read My Apology</button>
+
+    <div id="message" class="hidden">
+        <p>
+            You are a wonderful friend and I truly value our friendship.
+            Sometimes misunderstandings happen, and unfortunately I made a mistake.
+        </p>
+
+        <p>
+            I understand if you're upset, and I'm not looking for excuses.
+            I just want you to know that I'm genuinely sorry.
+        </p>
+
+        <p>
+            Thank you for being such a good friend.
+            I hope we can move forward with the same friendship and respect as before.
+        </p>
+
+        <div class="final">
+            🙏 I'm Really Sorry 🙏
+        </div>
+    </div>
+</div>
+
+<script>
+function showMessage(){
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
