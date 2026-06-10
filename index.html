@@ -3,78 +3,176 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sorry Friend</title>
+<title>For Keerthi ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:'Segoe UI',sans-serif;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
 }
 
 body{
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fad0c4);
+    overflow-x:hidden;
+    color:white;
+}
+
+/* Navigation */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(15px);
+    padding:15px 0;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#fff7c0;
+}
+
+/* Hero */
+
+.hero{
     min-height:100vh;
     display:flex;
     justify-content:center;
     align-items:center;
-    background:linear-gradient(135deg,#74ebd5,#9face6);
-    overflow:hidden;
-}
-
-.container{
-    width:90%;
-    max-width:700px;
-    background:white;
-    padding:40px;
-    border-radius:25px;
     text-align:center;
-    box-shadow:0 15px 40px rgba(0,0,0,0.15);
-    animation:fadeIn 1.5s ease;
+    padding:100px 20px;
 }
 
-h1{
-    font-size:60px;
-    color:#4f46e5;
+.hero-content{
+    max-width:900px;
+}
+
+.hero h1{
+    font-size:4rem;
     margin-bottom:20px;
+    animation:fadeIn 2s ease;
 }
 
-.main-text{
-    font-size:22px;
-    color:#444;
+.hero p{
+    font-size:1.4rem;
     line-height:1.8;
-    margin-bottom:20px;
 }
 
-button{
-    background:#4f46e5;
-    color:white;
-    border:none;
+.btn{
+    margin-top:35px;
+    display:inline-block;
     padding:15px 35px;
-    font-size:18px;
+    border-radius:50px;
+    text-decoration:none;
+    color:#ff4d6d;
+    background:white;
+    font-weight:700;
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+/* Sections */
+
+.section{
+    width:90%;
+    max-width:1100px;
+    margin:60px auto;
+    padding:60px;
+    border-radius:30px;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(15px);
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.section h2{
+    text-align:center;
+    margin-bottom:25px;
+    font-size:2.5rem;
+}
+
+.section p{
+    text-align:center;
+    font-size:1.2rem;
+    line-height:2;
+}
+
+/* Special Box */
+
+.special-box{
+    text-align:center;
+    padding:40px;
+}
+
+.special-btn{
+    padding:15px 35px;
+    border:none;
     border-radius:50px;
     cursor:pointer;
-    transition:0.3s;
-}
-
-button:hover{
-    transform:scale(1.05);
-}
-
-.hidden{
-    display:none;
-    margin-top:25px;
     font-size:18px;
-    color:#555;
-    line-height:1.8;
-    animation:slideUp 1s ease;
+    font-weight:600;
+    color:#ff4d6d;
+    background:white;
 }
 
-.final{
-    margin-top:20px;
-    font-size:26px;
-    font-weight:bold;
-    color:#4f46e5;
+.hidden-message{
+    margin-top:25px;
+    display:none;
+    font-size:1.4rem;
+    animation:fadeIn 1s ease;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:50px 20px;
+    font-size:1.1rem;
+}
+
+/* Hearts */
+
+.heart{
+    position:fixed;
+    bottom:-20px;
+    color:white;
+    animation:floatUp 8s linear forwards;
+    pointer-events:none;
+}
+
+/* Animations */
+
+@keyframes floatUp{
+    0%{
+        transform:translateY(0);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
 }
 
 @keyframes fadeIn{
@@ -88,56 +186,223 @@ button:hover{
     }
 }
 
-@keyframes slideUp{
-    from{
-        opacity:0;
-        transform:translateY(20px);
-    }
-    to{
-        opacity:1;
-        transform:translateY(0);
-    }
+.reveal{
+    opacity:0;
+    transform:translateY(60px);
+    transition:1s;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.8rem;
+}
+
+.hero p{
+    font-size:1.1rem;
+}
+
+.section{
+    padding:30px;
+}
+
+.section h2{
+    font-size:2rem;
+}
+
+.section p{
+    font-size:1rem;
+}
+
+nav ul{
+    gap:15px;
+    flex-wrap:wrap;
+}
 }
 </style>
 </head>
+
 <body>
 
-<div class="container">
-    <h1>😔 Sorry</h1>
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#story">Story</a></li>
+        <li><a href="#special">Special</a></li>
+        <li><a href="#message">Message</a></li>
+    </ul>
+</nav>
 
-    <p class="main-text">
-        I know I made a mistake.<br>
-        It was never my intention to hurt or upset you.
+<!-- Hero -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Dear Keerthi ❤️</h1>
+
+        <p>
+            Some people enter our lives quietly,
+            but somehow they leave a beautiful mark
+            on every day that follows.
+        </p>
+
+        <a href="#story" class="btn">
+            Read More ✨
+        </a>
+    </div>
+</section>
+
+<!-- Story -->
+
+<section class="section reveal" id="story">
+    <h2>The Beginning 🌹</h2>
+
+    <p>
+        I never expected someone could become so important
+        without even trying.
+
+        Somehow conversations became longer,
+        smiles became bigger,
+        and ordinary days became memorable.
+    </p>
+</section>
+
+<section class="section reveal">
+    <h2>What Makes You Different ✨</h2>
+
+    <p>
+        It's not one thing.
+
+        It's the way you make people comfortable.
+
+        It's the way your presence can brighten a room.
+
+        It's the way simple moments become special.
+    </p>
+</section>
+
+<section class="section reveal">
+    <h2>A Small Truth ❤️</h2>
+
+    <p>
+        Sometimes the best part of a day
+        is seeing your name appear on the screen.
+
+        Sometimes the happiest moments
+        are the conversations that seem endless.
+    </p>
+</section>
+
+<!-- Special -->
+
+<section class="section reveal" id="special">
+
+    <div class="special-box">
+
+        <h2>For Keerthi 💖</h2>
+
+        <p>
+            Some feelings are difficult to explain.
+            They don't need grand words.
+            They simply grow stronger with time.
+        </p>
+
+        <br><br>
+
+        <button class="special-btn" onclick="showMessage()">
+            Click Here 🌸
+        </button>
+
+        <div class="hidden-message" id="hiddenMessage">
+            🌹 You make ordinary days feel extraordinary. 🌹
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Message -->
+
+<section class="section reveal" id="message">
+
+    <h2>A Message 💌</h2>
+
+    <p>
+        If someone asked what makes a day better,
+        I wouldn't talk about weather,
+        luck, or success.
+
+        I'd simply say:
+
+        Some people have a way of making everything brighter.
+
+        And you're one of them.
     </p>
 
-    <button onclick="showMessage()">Read My Apology</button>
+</section>
 
-    <div id="message" class="hidden">
-        <p>
-            You are a wonderful friend and I truly value our friendship.
-            Sometimes misunderstandings happen, and unfortunately I made a mistake.
-        </p>
-
-        <p>
-            I understand if you're upset, and I'm not looking for excuses.
-            I just want you to know that I'm genuinely sorry.
-        </p>
-
-        <p>
-            Thank you for being such a good friend.
-            I hope we can move forward with the same friendship and respect as before.
-        </p>
-
-        <div class="final">
-            🙏 I'm Really Sorry 🙏
-        </div>
-    </div>
-</div>
+<footer>
+    Made With ❤️ For Keerthi
+</footer>
 
 <script>
+
+/* Hidden Message */
+
 function showMessage(){
-    document.getElementById("message").style.display = "block";
+    document.getElementById("hiddenMessage").style.display="block";
 }
+
+/* Floating Hearts */
+
+function createHeart(){
+
+    const heart=document.createElement("div");
+
+    heart.classList.add("heart");
+
+    heart.innerHTML="❤️";
+
+    heart.style.left=Math.random()*100+"vw";
+
+    heart.style.fontSize=(Math.random()*20+15)+"px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },8000);
+}
+
+setInterval(createHeart,500);
+
+/* Scroll Reveal */
+
+function reveal(){
+
+    const reveals=document.querySelectorAll(".reveal");
+
+    reveals.forEach(item=>{
+
+        const windowHeight=window.innerHeight;
+
+        const top=item.getBoundingClientRect().top;
+
+        if(top < windowHeight-100){
+            item.classList.add("active");
+        }
+    });
+}
+
+window.addEventListener("scroll",reveal);
+reveal();
+
 </script>
 
 </body>
